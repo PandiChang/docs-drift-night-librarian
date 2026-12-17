@@ -1,1 +1,14 @@
-{"description":"Omega-style night crew that finds documentation drift and leaves an honest morning report","engines":{"node":">=22.18"},"name":"docs-drift-night-librarian","scripts":{"start":"node src/cli.js run --repo fixtures/sample-repo","test":"node --test"},"type":"module","version":"0.1.0"}
+{
+  "name": "docs-drift-night-librarian",
+  "version": "0.1.0",
+  "description": "Omega-style night crew that finds documentation drift and leaves an honest morning report",
+  "type": "module",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/PandiChang/docs-drift-night-librarian.git" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/cli.js run --repo fixtures/sample-repo",
+    "test": "node --test",
+    "check": "node --check src/librarian.js && node --check src/cli.js && node --test"
+  }
+}
