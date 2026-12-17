@@ -39,3 +39,8 @@
 - R37 零发现：git diff 逐文件复核，改动只含 librarian/cli/test/README/RECHECK/package/.gitignore/runs + 新增 LICENSE/sonar-project.properties/morning-report，无无关文件、无密钥。
 - R38 零发现：README 引用的 runs/morning-report.md、runs/night.log、runs/state.json 均存在，state step=4/cycle=1/findings=4 与晨报、日志一致。
 - 结论：本地代码/测试/README 改无可改（38 轮，末 3 轮零发现）；整件仍未完美——WeMakeDevs 报名、Tirion+SonarQube 质量门、Omega 接线、6h 长跑、≤3min 视频、feedback form、最终提交均待办，截止 2026-12-24 02:29 CST。
+
+## 批次C审计（2026-12-17）
+- 实跑 npm run check exit 0，16/16 测试过；CLI 探针：--help exit 0、仓不存在 exit 2 且报错明确、未知命令 exit 2；runs/morning-report.md 4 finding 与样本仓埋点一致；秘密扫描零命中；git 工作树干净（本记除外，commit 后净）。
+- 本地无新缺陷。累计 38 轮 + 本审计 3 轮零改动。
+- 整件未完美：报名、Tirion+SonarQube、Omega 接线、6h 长跑、视频、feedback、提交，截止 2026-12-24 02:29 CST。未提交/未发帖/未花钱。
